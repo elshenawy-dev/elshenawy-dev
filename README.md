@@ -17,7 +17,11 @@ I'm a pharmacist transitioning into software development. I have a foundation in
 - **Currently learning:** C#
 - **Tools:** Visual Studio, Git, GitHub
 
-## Featured project
+## Featured projects
+
+### [C# Practice](https://github.com/elshenawy-dev/CSharp-Practice)
+
+A topic-organized archive of my C# exercises and pharmacy-themed console practice. This is a learning repository that I update as I progress.
 
 ### [Course Management System](https://github.com/elshenawy-dev/Course-Management-System)
 
