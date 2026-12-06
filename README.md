@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi, I'm EL-SHENAWY 👋
 
-<!--
-**elshenawy-dev/elshenawy-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring .NET Backend Developer
 
-Here are some ideas to get you started:
+I'm a pharmacist transitioning into software development. I have a foundation in C++ and object-oriented programming, and I'm currently learning C# as I work toward a junior .NET backend role.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+
+- Building programming fundamentals through practical projects
+- Practicing classes, encapsulation, collections, and input validation
+- Learning C# now; SQL Server and ASP.NET Core are next on my roadmap
+- Interested in backend development and solving practical problems
+
+## Current skills
+
+- **Foundation:** C++, object-oriented programming
+- **Currently learning:** C#
+- **Tools:** Visual Studio, Git, GitHub
+
+## Featured project
+
+### [Course Management System](https://github.com/elshenawy-dev/Course-Management-System)
+
+A menu-driven C++ console application for managing students, courses, enrollments, and grades. It uses separate classes for the core entities and keeps data in memory while the program runs.
+
+## Learning roadmap
+
+1. Strengthen C# and object-oriented programming
+2. Learn SQL Server and relational database fundamentals
+3. Build backend projects with ASP.NET Core
+
+I use GitHub to document what I build and what I'm learning along the way.
